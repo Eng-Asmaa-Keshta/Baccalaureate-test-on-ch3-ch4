@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071330">
+<title>امتحان البكالوريا — Chapters 3 & 4 | Eng. Asmaa Keshta</title>
+<style>
+:root{--bg:#050d24;--navy:#0a1a3f;--card:#0e2150;--line:#244181;--blue:#2f7bff;--sky:#6fc3ff;--txt:#eef4ff;--mut:#a9bbe0;--ok:#35d49a;--bad:#ff7b8a;--gold:#ffd166}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;color:var(--txt);min-height:100vh;line-height:1.7;background:radial-gradient(900px 500px at 90% -10%,#1b4fbf55,transparent),radial-gradient(700px 500px at -10% 40%,#0c6fd633,transparent),linear-gradient(180deg,#071330,#040a1d);background-attachment:fixed}
+.wrap{max-width:860px;margin:auto;padding:16px 14px 40px}
+.card{background:linear-gradient(160deg,#112a63ee,#0b1b44ee);border:1px solid var(--line);border-radius:22px;padding:20px;margin-bottom:16px;box-shadow:0 18px 40px #0007,inset 0 1px 0 #ffffff14;animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+h1{font-size:1.6rem;line-height:1.5}h2{font-size:1.2rem;margin-bottom:10px}h3{font-size:1rem}
+.grad{background:linear-gradient(90deg,#fff,#8fd0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mut{color:var(--mut);font-size:.92rem}
+.hero{text-align:center;padding:28px 18px}.hero svg{width:92px;height:92px;margin-bottom:8px;filter:drop-shadow(0 8px 22px #2f7bff99)}
+.teacher{margin-top:16px;padding:14px;border-radius:16px;border:1px solid #6fc3ff55;background:linear-gradient(90deg,#0d3a8a88,#0a1f55)}
+.teacher b{font-size:1.25rem;display:block;direction:ltr}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.stat{background:#07163a;border:1px solid var(--line);border-radius:14px;text-align:center;padding:10px 4px}
+.stat b{display:block;font-size:1.5rem;color:var(--sky)}.stat span{font-size:.75rem;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:.86rem}td,th{border-bottom:1px solid #24418188;padding:7px 4px;text-align:right}th{color:var(--sky)}
+ul.rules{padding-inline-start:20px}
+input[type=text],textarea{width:100%;background:#06132f;color:var(--txt);border:1.5px solid var(--line);border-radius:14px;padding:13px;font:inherit}
+input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+textarea{min-height:170px;resize:vertical;direction:ltr;text-align:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#102a63;color:var(--txt);border-radius:14px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.pri{background:linear-gradient(135deg,#2f7bff,#0b4fd1);border-color:#77b3ff;box-shadow:0 8px 22px #2f7bff55}
+.btn.wa{background:linear-gradient(135deg,#1fae64,#0d7a47);border-color:#55e0a0}
+.btn.block{width:100%;margin-top:12px}.btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.top{position:sticky;top:0;z-index:5;background:#071535f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 14px}
+.top .row{max-width:860px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bar{height:8px;background:#06122c;border-radius:9px;overflow:hidden;max-width:860px;margin:8px auto 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#6fc3ff,#2f7bff);border-radius:9px;transition:width .3s}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tag{font-size:.75rem;background:#08183e;border:1px solid var(--line);border-radius:99px;padding:3px 11px;color:var(--sky)}
+.en{direction:ltr;text-align:left}
+.qtext{font-size:1.14rem;font-weight:700;margin-bottom:14px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;direction:ltr;text-align:left;background:#08173a;color:var(--txt);border:1.5px solid var(--line);border-radius:16px;padding:13px;margin-bottom:10px;font:inherit;cursor:pointer;transition:.15s}
+.opt:hover{border-color:var(--sky)}.opt b{flex:0 0 30px;height:30px;border-radius:10px;background:#15346f;display:grid;place-items:center}
+.opt.sel{background:linear-gradient(135deg,#17459f,#10306f);border-color:var(--sky);box-shadow:0 0 0 3px #2f7bff44}.opt.sel b{background:var(--sky);color:#04122e}
+.sign{margin-top:16px;border-top:1px dashed #6fc3ff55;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.8rem;color:var(--mut)}
+.sign em{font-family:"Segoe Script","Brush Script MT",cursive;font-size:1.2rem;color:var(--sky);direction:ltr}
+.nav{display:flex;gap:8px;justify-content:space-between}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:7px;margin:8px 0 14px;direction:ltr}
+.dot{height:42px;border-radius:12px;border:1.5px solid var(--line);background:#07163a;color:var(--txt);font-weight:700;cursor:pointer;position:relative}
+.dot.done{background:linear-gradient(135deg,#2f7bff,#1250c4);border-color:var(--sky)}.dot.cur{box-shadow:0 0 0 3px #fff}
+.dot.flag::after{content:"";position:absolute;top:-3px;right:-3px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+.modal{position:fixed;inset:0;background:#020818cc;z-index:20;overflow:auto;padding:14px}.modal .card{max-width:640px;margin:auto}
+.ring{width:170px;height:170px;border-radius:50%;margin:10px auto;display:grid;place-items:center;background:conic-gradient(var(--sky) calc(var(--p)*1%),#09183c 0)}
+.ring div{width:138px;height:138px;border-radius:50%;background:var(--navy);display:grid;place-items:center;align-content:center}.ring b{font-size:2.1rem}
+.lrow{margin:12px 0}.lrow .h{display:flex;justify-content:space-between;gap:8px;font-size:.9rem}
+.box{border-radius:14px;padding:12px;margin-top:10px;border:1px solid;white-space:pre-wrap;overflow-wrap:anywhere}
+.box.me{background:#08173a;border-color:var(--line)}.box.model{background:#0b3a2e88;border-color:#35d49a66}.box.bad{background:#47162a88;border-color:#ff7b8a66}
+.pt{display:flex;gap:10px;align-items:flex-start;margin-top:8px;cursor:pointer;direction:ltr;text-align:left}.pt input{width:20px;height:20px;margin-top:4px;flex:none}
+.center{text-align:center}
+#warn{display:none;background:#5a3a00;padding:8px;text-align:center}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:1.35rem}.btn{padding:10px 13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="warn">⚠️ المتصفح لا يسمح بالحفظ (وضع خاص؟). لا تغلق الصفحة قبل التسليم.</div>
+<main id="app"></main>
+<div id="modal"></div>
+<noscript><p style="padding:20px">يلزم تفعيل JavaScript لفتح الامتحان.</p></noscript>
+<script>
+const LESSONS = {
+ "3-1":{ar:"الهيكل العام لتطبيقات الويب",en:"Overall Structure of Web Applications",tip:"الطبقات الثلاث (Frontend / Backend / Database) ودور كل واحدة وخطوات البحث الست."},
+ "3-2":{ar:"طرق الاتصال في تطبيقات الويب",en:"Web Application Communication Methods",tip:"Client/Server و HTTP/HTTPS و GET/POST وأكواد الحالة 200/404/500 و API و JSON."},
+ "3-3":{ar:"أساسيات تقنيات الواجهة الأمامية",en:"Fundamentals of Frontend Technology",tip:"HTML/CSS/JavaScript و Semantic HTML و Responsive Design و React/Vue/Next.js."},
+ "4-1":{ar:"أنواع وخصائص الوسائط",en:"Types and Characteristics of Media",tip:"جدول مقارنة TV/Radio/Newspaper/Website/SNS ومزايا وقيود المواقع واختيار الوسيط."},
+ "4-2":{ar:"تصميم المعلومات وتجربة المستخدم",en:"Information Design and User Experience",tip:"Persona و Wireframe ومبادئ CRAP الأربعة و UCD و Usability و Accessibility."},
+ "4-3":{ar:"طرق تقييم المواقع",en:"Methods for Evaluating Websites",tip:"التقييم الكيفي والكمي و PV و Bounce rate و CVR والتقييم الإرشادي Heuristic."},
+ "4-4":{ar:"عملية التحسين المستمر للمواقع",en:"Iterative Improvement Process",tip:"خطوات PDCA الأربع ومراحل Design Thinking الخمس وشروط A/B testing."}
+};
+// [lesson, source, question, options, correct, explanation]
+const MCQ=[["3-1", "التقييمات ص48", "A web application is usually built from:", ["Three layers.", "Two layers.", "One layer.", "Several layers."], 0, "Frontend, backend and database."], ["3-1", "التقييمات ص48", "The layer responsible for displaying screens and collecting user data and actions is:", ["Backend.", "Database.", "Frontend.", "Processing server."], 2, "The frontend is the screen component users see; it accepts user input."], ["3-1", "التقييمات ص49", "In a video-sharing website, collecting the number of views and selecting recommended videos belongs to:", ["Frontend", "Backend", "Database", "Communication network"], 1, "Processing and control belong to the backend."], ["3-1", "التقييمات ص50", "When searching for a product in online store, which layer sends the request to the database?", ["Frontend", "Backend", "Database itself", "Browser"], 1, "The backend searches the database for matching products."], ["3-1", "التقييمات ص51", "Which of the following is an example of a web application?", ["A video player program installed on a device", "An online map website", "A desktop calculator application", "An image editing program"], 1, "A web application is used through a browser."], ["3-2", "التقييمات ص53", "The client in web applications is:", ["The server that processes requests.", "The program or device that sends requests.", "The database.", "The communication protocol."], 1, "The client requests data or processing from the server."], ["3-2", "التقييمات ص53", "When sending login information, it is preferable to use:", ["GET", "POST", "200", "404"], 1, "POST sends data to the server."], ["3-2", "التقييمات ص54", "The main difference between HTTP and HTTPS is:", ["HTTPS uses TLS encryption.", "HTTP is always faster.", "HTTPS does not support POST.", "HTTP uses JSON."], 0, "HTTPS adds encryption to HTTP."], ["3-2", "التقييمات ص54", "JSON format is used for:", ["Designing the user interface.", "Exchanging structured data.", "Encrypting communication.", "Determining status codes."], 1, "JSON is a data format used with APIs."], ["3-2", "التقييمات ص56", "Which of the following status codes indicates an internal server error?", ["200", "404", "500", "302"], 2, "500 means a problem occurred on the server side."], ["3-3", "التقييمات ص58", "HTML is responsible for:", ["Visual appearance.", "The basic structure of the page.", "Interactive behavior.", "Performance improvement."], 1, "HTML defines the structure."], ["3-3", "التقييمات ص58", "Which of the following is NOT an HTML semantic element?", ["<header>", "<e-mail>", "<main>", "<footer>"], 1, "<e-mail> is not an HTML semantic element."], ["3-3", "التقييمات ص59", "JavaScript adds:", ["Headings and paragraphs.", "Colors and fonts.", "Interactive behavior.", "Semantic elements."], 2, "JavaScript adds behavior and interactivity."], ["3-3", "التقييمات ص59", "Responsive design means:", ["Adjusting the layout according to different screen sizes.", "Using JavaScript only.", "Improving databases.", "Hiding unimportant content."], 0, "The layout adjusts to PCs, smartphones and tablets."], ["3-3", "التقييمات ص59", "The Next.js framework is built on:", ["Vue", "React", "HTML", "CSS"], 1, "Next.js adds features on top of React."], ["4-1", "التقييمات ص63", "Which of the following is a constraint of websites?", ["Their information cannot be updated at any time.", "Two-way interaction with users is not possible.", "A website normally requires an Internet connection.", "They can display text only and cannot include multimedia."], 2, "Websites normally require an Internet connection."], ["4-1", "التقييمات ص63", "Which medium is most suitable for sending campaign information directly to specific people?", ["Television", "Website", "Email or direct messaging", "Radio"], 2, "Email and direct messages are delivered individually."], ["4-1", "التقييمات ص64", "Which purpose is most suitable for SNS?", ["Presenting detailed, structured information across many pages and sections.", "Accessing printed information without an Internet connection.", "Spreading information rapidly through sharing and word of mouth.", "Delivering information directly and individually to specific people."], 2, "SNS users share and spread information."], ["4-1", "كتاب المدرسة ص78", "From the following options (A–D), choose the one that is NOT an appropriate characteristic of websites.", ["Information can be updated at any time.", "Information automatically reaches users without them actively accessing it.", "Text, images, and video can be combined and presented.", "Two-way interaction is possible through forms and comments."], 1, "Information does not reach users unless they access it."], ["4-1", "كتاب المدرسة ص80", "From the following options (A–D), choose the one that most appropriately describes the choice of media.", ["Information dissemination should always use only one medium.", "Regardless of purpose or target audience, a website is sufficient.", "It is important to choose the most suitable medium according to the purpose and target audience.", "With SNS, TV and websites are not needed."], 2, "Choose by purpose and target audience."], ["4-2", "كتاب المدرسة ص85", "From the following options (A–D), choose the one that is NOT an appropriate piece of information to include in setting up a persona.", ["The user's age and occupation", "The user's purpose for using the website", "The performance of the website's server", "The challenges the user faces"], 2, "A persona describes the user, not the server."], ["4-2", "كتاب المدرسة ص87", "From the following options (A–D), choose the one that is NOT included in the four principles of design (CRAP principles).", ["Contrast", "Encryption", "Alignment", "Proximity"], 1, "CRAP = Contrast, Repetition, Alignment, Proximity."], ["4-2", "كتاب المدرسة ص87", "From the following options (A–D), choose the one that most appropriately describes the concept of user-centered design.", ["Prioritize the design that the developer finds easy to use.", "Place the highest importance on visual design.", "Begin the design from what the user needs.", "Use as many of the latest technologies as possible."], 2, "UCD begins from what the user needs."], ["4-2", "التقييمات ص69", "Which term refers to how easily users can navigate the website and achieve their goals?", ["Accessibility", "Usability", "Visual contrast", "Proximity"], 1, "Usability is how easily users can use the site."], ["4-2", "التقييمات ص70", "Which action is an appropriate application of the Repetition principle in web-page design (CRAP)?", ["Making headings large and changing their color randomly on every page.", "Standardizing the font and color of headings across all pages to match the design of bullet point icons.", "Distracting user's attention by scattering elements across the screen.", "Hiding primary navigation buttons inside complex submenus."], 1, "Repetition gives consistency."], ["4-3", "التقييمات ص75", "Which method is a qualitative evaluation tool used to understand the reasons behind users' behavior and experience?", ["Usability testing", "Web analytics", "A/B testing", "Conversion rate (CVR)"], 0, "Usability testing observes actual use."], ["4-3", "التقييمات ص76", "What is meant by the term “Heuristic Evaluation”?", ["Measuring behavior using numerical data.", "A method in which experts check UI (User Interface) by rules of thumb.", "Testing two options to verify which leads to better results.", "The total number of page views."], 1, "Experts identify UI problems using heuristics."], ["4-3", "التقييمات ص76", "Which of the following is a basic heuristic for user interface design?", ["Bounce Rate", "Page Views (PV)", "Error prevention", "Conversion Rate (CVR)"], 2, "The lesson lists consistency, error prevention and visibility of system status."], ["4-3", "التقييمات ص77", "When web analytics show a high PV with a low CVR, this indicates that:", ["All visitors have successfully completed their purchases.", "Many users reach the page but do not complete the intended action.", "The website has received no visits.", "The design is completely successful and requires no qualitative evaluation."], 1, "High views with few target actions."], ["4-3", "كتاب المدرسة ص92", "From the following options (A–D), choose the one that most appropriately describes the conversion rate.", ["The proportion of times a page has been viewed", "The proportion of visits that ended after viewing only the first page", "The proportion of visits that achieved a target action (product purchase, member registration, etc.)", "The proportion of viewed pages relative to the total number of pages on the site"], 2, "CVR measures target actions."], ["4-4", "كتاب المدرسة ص99", "From the following options (A–D), choose the one that corresponds to “Check” in the PDCA cycle.", ["Set the goal of reducing the bounce rate by 10%.", "Change the design of the homepage.", "Measure the bounce rate after the change.", "Consider another improvement measure."], 2, "Check = measure and evaluate results."], ["4-4", "كتاب المدرسة ص99", "From the following options (A–D), choose the one that is NOT an appropriate way of conducting A/B testing.", ["Prepare two patterns and compare them.", "Change multiple elements at the same time.", "Make decisions only after collecting a sufficient amount of data.", "Show each pattern to actual users."], 1, "Change only one element at a time."], ["4-4", "التقييمات ص81", "During the Plan stage of PDCA, what should the team do?", ["Implement changes immediately.", "Measure results and compare them with the baseline.", "Set a clear goal and plan an appropriate change.", "Adopt what worked and revise the plan."], 2, "Plan = set goals and plan the change."], ["4-4", "التقييمات ص82", "Which design-thinking stage involves understanding users’ experiences and needs through observation, questions, and appropriate research?", ["Define", "Ideate", "Empathize", "Test"], 2, "Empathize = understand the user."], ["4-4", "كتاب المدرسة ص101", "From the following options (A–D), choose the one that most appropriately describes the concept of the website improvement process.", ["If a perfect website is built initially, no improvement is needed.", "It is enough to improve only the visual design.", "It is important to gradually improve by repeating evaluation and improvement.", "All improvements should be done with A/B testing alone."], 2, "Improve gradually in repeated cycles."]];
+// [lesson, source, question, [[model point, keywords]]]
+const ESSAY=[["3-1", "التقييمات ص50", "Explain the difference between the frontend and backend in web applications, providing an example for each.", [["The frontend is the screen users see and interact with in the browser.", "frontend|front-end|الواجهة & see|screen|display|browser|interact|يرى|شاشة|المتصفح"], ["The backend is server-side processing that users do not see; it processes data and makes decisions.", "backend|back-end|الخلفية & server|process|decision|hidden|not see|logic|خادم|معالج"], ["Example of a frontend job: showing a search screen, product list or input form.", "search screen|search box|product list|listing|form|cart|timeline|playback|شاشة البحث|نموذج"], ["Example of a backend job: login authentication or searching for matching products.", "login|authentic|payment|stock|recommend|search|match"]]], ["3-1", "التقييمات ص50", "Trace the steps of a product search request in an online store across the three-layer architecture, and explain the role of each layer.", [["The frontend receives the keywords typed by the user.", "frontend|front-end|الواجهة & keyword|input|enter|type|receive|كلمة|يدخل"], ["The frontend sends the keywords (request) to the backend.", "send|pass|request|يرسل & backend|back-end|server|الخلفية"], ["The backend searches the database for matching products.", "backend|back-end|server|الخلفية & search|query|look|match|يبحث|استعلام"], ["The database returns the matching product data to the backend.", "database|قاعدة & return|send|give|retriev|reply|ترجع|يعيد"], ["The backend organizes the results and the frontend displays them on the screen.", "result|النتائج & display|show|appear|يعرض|تظهر"]]], ["3-2", "التقييمات ص55", "Why should HTTPS be used on a login page?", [["HTTPS adds SSL/TLS encryption to HTTP.", "encrypt|ssl|tls|تشفير"], ["Encryption reduces the risk of third parties reading (intercepting) the content.", "third part|intercept|read|eavesdrop|steal|hack|attack|اعتراض|قراءة|سرقة"], ["A login page sends sensitive data such as passwords, so it must be protected.", "password|sensitive|credential|login information|personal|كلمة المرور|كلمة السر"]]], ["3-2", "التقييمات ص53", "Explain the difference between GET and POST methods, giving an example of each.", [["GET retrieves data from the server.", "get & retriev|fetch|request|read|display|show|obtain|جلب"], ["POST sends data to the server.", "post & send|submit|يرسل|إرسال"], ["Example of GET: displaying a web page or search results.", "web page|webpage|search|display|صفحة|بحث"], ["Example of POST: sending login information or form contents.", "login|log in|form|password|register|تسجيل"]]], ["3-3", "التقييمات ص58", "Explain the role of HTML, CSS, and JavaScript in building a web page.", [["HTML defines the structure (headings, paragraphs, images, links).", "html & structur|skeleton|frame|heading|paragraph|هيكل|بنية"], ["CSS specifies the appearance (colors, layout, size, fonts).", "css & appear|style|styling|color|colour|layout|font|design|شكل|مظهر|ألوان"], ["JavaScript adds behavior and interactivity.", "javascript|js & behav|interact|dynamic|button|update|react|تفاعل|سلوك"], ["The three have independent roles and are combined to create one page.", "together|combin|independent|cooperat|all three|complement|معا|معًا|تكامل"]]], ["3-3", "التقييمات ص58", "Why is semantic HTML important in building web pages?", [["Semantic HTML describes each part of a page using tags that indicate their meaning.", "meaning|meaningful|purpose|معنى|دلال"], ["Accessibility: screen readers understand the structure, helping users with visual impairments.", "accessib|screen reader|blind|visual|impair|قارئ|المكفوف|ضعاف"], ["SEO: search engines understand the content more correctly.", "seo|search engine|محرك"], ["Example elements: <header>, <nav>, <main>, <footer>.", "header|nav|main|footer"]]], ["4-1", "التقييمات ص63", "Explain the main strengths and constraints of websites compared with traditional media.", [["Strength: text, images, video and audio can be combined.", "text|image|video|audio|multimedia|divers|نص|صور|فيديو & combin|divers|together|multi|and|,|،|دمج"], ["Strength: information can be updated at any time and accessed from almost anywhere.", "updat|تحديث & any time|anytime|anywhere|any where|world|always|وقت|مكان"], ["Strength: two-way interaction through forms and comments.", "two-way|two way|interact|form|comment|تفاعل"], ["Constraint: normally needs an Internet connection.", "internet|online|connection|network|إنترنت|انترنت"], ["Constraint: information only reaches users who access it (and display/speed depend on the device and network).", "actively|access it|visit|seek|open the|speed|device|يزور|يدخل|الجهاز"]]], ["4-1", "التقييمات ص63", "Explain why organizations often combine multiple media, such as directing viewers from a TV commercial to a website, rather than relying on one single medium.", [["TV reaches many people at once with video and audio.", "tv|television|التلفزيون|التليفزيون & many|wide|mass|at once|reach|large|عدد كبير"], ["A website provides detailed information that can be viewed at any time.", "website|web site|الموقع & detail|any time|anytime|depth|full|تفاصيل"], ["SNS lets users share and spread information rapidly by word of mouth (two-way).", "sns|social|التواصل & share|spread|word of mouth|rapid|fast|مشاركة|انتشار"], ["Each medium has strengths and constraints, so they are combined according to purpose and audience.", "purpose|audience|strength|constraint|combin|each medium|الغرض|الجمهور"]]], ["4-2", "كتاب المدرسة ص85", "Explain why a designer creates a persona and a wireframe before choosing colors and fonts.", [["A persona is a concrete typical user (age, occupation, purpose, challenges).", "persona & user|person|age|occupation|need|goal|مستخدم|شخصية"], ["It keeps the design focused on the user's needs so its direction does not drift.", "need|focus|drift|direction|assumption|user's|احتياج"], ["A wireframe fixes the placement and priority of information without decoration.", "wireframe|wire frame|المخطط & place|priority|layout|position|structure|ترتيب|أولوية"], ["It separates structure from visual preference and helps stakeholders reach agreement.", "agree|stakeholder|preference|taste|discussion|separat|اتفاق|الذوق"]]], ["4-2", "التقييمات ص70", "Identify the four CRAP design principles and briefly explain how they help organize the appearance of web pages.", [["Contrast: highlight the most important information and show priority.", "contrast|التباين & highlight|important|priority|stand out|differen|emphas|إبراز|الأهم"], ["Repetition: repeat styles to give consistency.", "repetition|repeat|التكرار & consisten|same|unif|اتساق|توحيد"], ["Alignment: align elements to a common baseline to give order.", "alignment|align|المحاذاة & order|organi|baseline|line|edge|neat|تنظيم|خط"], ["Proximity: place related items close together so they are seen as one group.", "proximity|التقارب & group|close|related|together|near|مجموعة|قريب"]]], ["4-3", "التقييمات ص76", "Why is combining qualitative and quantitative evaluation more useful when evaluating a website than relying on only one of them?", [["Quantitative evaluation uses numerical data (PV, bounce rate, CVR) to show how much is happening.", "quantitative|الكمي & number|numeric|data|statistic|how much|pv|bounce|cvr|أرقام"], ["Qualitative evaluation explores why, through users' voices and behavior.", "qualitative|الكيفي|النوعي & why|reason|voice|behav|opinion|feel|لماذا|أسباب"], ["Techniques: usability testing, interviews, heuristic evaluation.", "usability test|interview|heuristic|اختبار|مقابلات"], ["Combining both gives a more accurate evaluation and a clear path to improvement.", "combin|both|together|accurat|clear|complete|improve|معا|معًا|أدق"]]], ["4-3", "التقييمات ص76", "Define heuristic evaluation. Who conducts it, and how is it related to user interface rules?", [["It is a method that identifies problems in a website's UI (user interface).", "problem|issue|ui|interface|مشاكل"], ["It is carried out by experts.", "expert|specialist|خبير|خبراء"], ["It is based on rules of thumb (heuristics).", "rules of thumb|rule of thumb|thumb rules|heuristics|guideline|principle|قواعد"], ["Examples: consistency, error prevention, visibility of system status.", "consistency|error prevention|visibility|status"]]], ["4-4", "التقييمات ص84", "Apply the PDCA cycle to a practical example in which the completion rate of a registration form is to be increased from 40% to 50%. Explain all four stages.", [["Plan: set the goal (raise completion from 40% to 50%) and plan a change to the form.", "plan & goal|target|50|هدف|خطة"], ["Do: carry out the change to the registration form.", "do & change|execut|implement|apply|carry|تنفيذ"], ["Check: measure the completion rate after the change and compare it with the goal.", "check & measur|compar|evaluat|قياس"], ["Act: keep the change if it worked, otherwise plan the next improvement and repeat.", "act & continue|keep|adopt|next|repeat|improv|revise|cycle|again|تكرار"]]], ["4-4", "التقييمات ص83", "State two conditions required for a successful A/B test when the aim is to isolate the effect of one specific change.", [["Change only one element at a time, so the cause of the effect is clear.", "one element|only one|single|one thing|one change|عنصر واحد"], ["Make decisions only after collecting a sufficient amount of data.", "enough|sufficient|sample|amount of data|large|كاف"]]], ["4-4", "التقييمات ص82", "Name the five steps of design thinking and briefly explain Empathize and Define.", [["The five steps: Empathize, Define, Ideate, Prototype, Test.", "empath & defin & ideat & prototyp & test"], ["Empathize: understand the user's challenges and needs.", "empath & user|need|challenge|understand|المستخدم"], ["Define: clarify the problem to be solved.", "defin & problem|المشكلة"]]]];
+
+const PHONE="01007243344", WA="201007243344", TEACHER="Eng. Asmaa Keshta", TITLE_AR="خبير الذكاء الاصطناعي المعتمد بالمعهد القومي للاتصالات وتكنولوجيا المعلومات";
+const KEY="bacc-ch3-4-exam-v3", L="ABCD";
+const Q=[];
+// same wording as the source; only the option order is balanced
+const POS=[1,3,0,2,1,0,3,2,0,2,1,3,2,0,3,1,0,3,1,2,3,1,2,0,2,0,3,1,0,2,1,3,1,3,0];
+MCQ.forEach((m,i)=>{const opts=m[3].filter((_,j)=>j!==m[4]);opts.splice(POS[i],0,m[3][m[4]]);Q.push({type:"mcq",lesson:m[0],src:m[1],text:m[2],opts,ans:POS[i],why:m[5],max:2})});
+ESSAY.forEach(e=>Q.push({type:"essay",lesson:e[0],src:e[1],text:e[2],points:e[3].map(p=>({t:p[0],k:p[1]})),max:e[3].length}));
+const TOTAL=Q.reduce((s,q)=>s+q.max,0), MCQT=MCQ.length*2, ET=TOTAL-MCQT;
+
+const fresh=()=>({view:"intro",name:"",ans:{},flags:{},cur:0,over:{},sent:false,date:""});
+let S=fresh(), storageOK=true;
+try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.view)S=Object.assign(fresh(),v);localStorage.setItem(KEY+"-t","1")}catch(e){storageOK=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storageOK=false}document.getElementById("warn").style.display=storageOK?"none":"block"}
+addEventListener("pagehide",save);document.addEventListener("visibilitychange",save);
+
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const answered=i=>Q[i].type==="mcq"?S.ans[i]!==undefined:!!(S.ans[i]||"").trim();
+const count=()=>Q.filter((_,i)=>answered(i)).length;
+const sign=()=>`<div class="sign"><em>${TEACHER}</em><span>${TITLE_AR}<br>📞 <bdi dir="ltr">${PHONE}</bdi></span></div>`;
+const logo=`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd8ff"/><stop offset="1" stop-color="#1455d9"/></linearGradient></defs><path d="M50 4 90 27v46L50 96 10 73V27z" fill="url(#g)"/><path d="M50 14 81 32v36L50 86 19 68V32z" fill="#0a1a3f"/><path d="M38 37 25 50l13 13M62 37l13 13-13 13M56 32 44 68" stroke="#8fd8ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+/* ---------- marking ---------- */
+function hit(text,term){term=term.trim();if(!term)return false;
+ if(/^[a-z0-9]{1,4}$/.test(term))return new RegExp("(^|[^a-z0-9])"+term+"(s|es)?($|[^a-z0-9])").test(text);
+ return text.includes(term)}
+function auto(i){const t=(S.ans[i]||"").toLowerCase().replace(/[’‘]/g,"'");
+ if(t.trim().split(/\s+/).length<3)return Q[i].points.map(()=>false);
+ return Q[i].points.map(p=>p.k.split("&").every(g=>g.split("|").some(w=>hit(t,w))))}
+const checks=i=>{const a=auto(i),o=S.over[i]||{};return a.map((v,j)=>o[j]!==undefined?o[j]:v)};
+const score=i=>Q[i].type==="mcq"?(S.ans[i]===Q[i].ans?2:0):checks(i).filter(Boolean).length;
+function analysis(){const by={};for(const k in LESSONS)by[k]={got:0,max:0};let mcq=0,es=0;
+ Q.forEach((q,i)=>{const s=score(i);by[q.lesson].got+=s;by[q.lesson].max+=q.max;q.type==="mcq"?mcq+=s:es+=s});
+ const got=mcq+es,pct=Math.round(got/TOTAL*100);
+ const level=pct>=90?"ممتاز — قريب جدًا من الدرجة النهائية":pct>=75?"جيد جدًا — راجع النقاط الناقصة":pct>=60?"جيد — تحتاج تركيز على الدروس الأضعف":pct>=50?"مقبول — تحتاج مراجعة منظمة":"تحتاج مراجعة الدروس من البداية";
+ const weak=Object.keys(by).map(k=>({k,p:Math.round(by[k].got/by[k].max*100)})).filter(x=>x.p<100).sort((a,b)=>a.p-b.p);
+ const advice=[];
+ if(got<TOTAL){weak.slice(0,3).forEach(w=>advice.push(`درس ${w.k} (${w.p}%): ${LESSONS[w.k].tip}`));
+  if(mcq<MCQT)advice.push(`الاختيار من متعدد: أخطأت أو تركت ${(MCQT-mcq)/2} سؤال؛ اقرأ السبب تحت كل إجابة.`);
+  if(es<ET)advice.push(`المقالي: ينقصك ${ET-es} نقطة؛ اكتب كل نقطة في سطر مستقل واستخدم المصطلح الإنجليزي ثم اشرحه بمثال.`)}
+ else advice.push("حصلت على الدرجة النهائية. ثبّت مستواك بإعادة الامتحان بعد أسبوع.");
+ return{by,mcq,es,got,pct,level,advice}}
+
+/* ---------- screens ---------- */
+function render(){save();closeMap();
+ ({intro,exam,submit,results}[S.view]||intro)();scrollTo(0,0)}
+function go(v){S.view=v;render()}
+function intro(){const started=count()>0;
+ app.innerHTML=`<div class="wrap"><section class="card hero">${logo}
+ <h1 class="grad">امتحان البكالوريا المصرية الشامل</h1><p class="mut">Unit 3: Web Applications · Unit 4: Web and Media Design</p>
+ <div class="teacher"><b>${TEACHER}</b>${TITLE_AR}<br>📞 <bdi dir="ltr">${PHONE}</bdi></div></section>
+ <section class="card"><h2>ملخص الامتحان</h2><div class="stats">
+ <div class="stat"><b>35</b><span>اختيار من متعدد<br>${MCQT} درجة</span></div><div class="stat"><b>15</b><span>سؤال مقالي<br>${ET} درجة</span></div>
+ <div class="stat"><b>7</b><span>دروس</span></div><div class="stat"><b>${TOTAL}</b><span>الدرجة الكلية</span></div></div>
+ <table><tr><th>الدرس</th><th>MCQ</th><th>مقالي</th></tr>${Object.keys(LESSONS).map(k=>`<tr><td><bdi>${k}</bdi> — ${LESSONS[k].ar}</td><td>${Q.filter(q=>q.lesson===k&&q.type==="mcq").length}</td><td>${Q.filter(q=>q.lesson===k&&q.type==="essay").length}</td></tr>`).join("")}</table></section>
+ <section class="card"><h2>تعليمات</h2><ul class="rules"><li>الأسئلة وإجابات المقالي باللغة الإنجليزية.</li><li>إجاباتك تُحفظ تلقائيًا على نفس الجهاز والمتصفح حتى لو أُغلقت الصفحة.</li><li>استخدم خريطة الأسئلة للتنقل، وعلّم ⚑ على السؤال الذي تريد الرجوع إليه.</li><li>بعد التسليم أرسل إجاباتك على واتساب ثم يظهر التصحيح.</li></ul>
+ <p style="margin:14px 0 6px"><label for="nm">اسم الطالب/ة *</label></p><input type="text" id="nm" maxlength="60" autocomplete="name" value="${esc(S.name)}" placeholder="اكتب اسمك الثلاثي">
+ <button class="btn pri block" id="start">${started?"استكمال الامتحان ←":"ابدأ الامتحان ←"}</button></section>${sign()}</div>`;
+ const nm=$("#nm"),b=$("#start"),upd=()=>b.disabled=nm.value.trim().length<2;
+ nm.oninput=()=>{S.name=nm.value;save();upd()};upd();b.onclick=()=>go("exam")}
+
+function exam(){const i=S.cur,q=Q[i];
+ app.innerHTML=`<header class="top"><div class="row"><button class="btn" id="home">⌂</button><div class="center"><b>سؤال ${i+1} / ${Q.length}</b><div class="mut" id="cnt"></div></div><button class="btn" id="mapb">🗺️ خريطة الأسئلة</button></div><div class="bar"><i id="pb"></i></div></header>
+ <div class="wrap"><article class="card"><div class="tags"><span class="tag">${q.type==="mcq"?"اختيار من متعدد":"سؤال مقالي"}</span><span class="tag">درس <bdi>${q.lesson}</bdi></span><span class="tag">${q.max} درجة</span><span class="tag">${q.src}</span></div>
+ <p class="qtext en">${esc(q.text)}</p>
+ ${q.type==="mcq"?q.opts.map((o,j)=>`<button class="opt ${S.ans[i]===j?"sel":""}" data-j="${j}" aria-pressed="${S.ans[i]===j}"><b>${L[j]}</b><span>${esc(o)}</span></button>`).join("")
+  :`<textarea id="es" placeholder="Write your answer here..." aria-label="Your answer">${esc(S.ans[i]||"")}</textarea><p class="mut">اكتب ${q.max} نقاط على الأقل (كل نقطة = درجة). <span id="saved"></span></p>`}
+ ${sign()}</article>
+ <div class="nav"><button class="btn" id="prev" ${i?"":"disabled"}>→ السابق</button><button class="btn" id="flag">${S.flags[i]?"⚑ إلغاء العلامة":"⚑ للمراجعة"}</button><button class="btn pri" id="next">${i<Q.length-1?"التالي ←":"تسليم ✓"}</button></div>
+ <button class="btn block" id="fin">إنهاء وتسليم الامتحان</button></div>`;
+ const prog=()=>{$("#cnt").textContent=`أجبت ${count()} من ${Q.length}`;$("#pb").style.width=count()/Q.length*100+"%"};prog();
+ app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{S.ans[i]=+b.dataset.j;save();app.querySelectorAll(".opt").forEach(x=>{const on=x===b;x.classList.toggle("sel",on);x.setAttribute("aria-pressed",on)});prog()});
+ const es=$("#es");if(es)es.oninput=()=>{S.ans[i]=es.value;save();prog();$("#saved").textContent=storageOK?"✓ تم الحفظ":""};
+ $("#prev").onclick=()=>{S.cur--;render()};
+ $("#next").onclick=()=>{if(i<Q.length-1){S.cur++;render()}else askSubmit()};
+ $("#flag").onclick=()=>{S.flags[i]=!S.flags[i];render()};
+ $("#mapb").onclick=openMap;$("#home").onclick=()=>go("intro");$("#fin").onclick=askSubmit}
+
+function closeMap(){$("#modal").innerHTML=""}
+function openMap(){const grid=t=>`<div class="map">${Q.map((q,i)=>q.type===t?`<button class="dot ${answered(i)?"done":""} ${S.flags[i]?"flag":""} ${i===S.cur?"cur":""}" data-i="${i}" title="${q.lesson}">${i+1}</button>`:"").join("")}</div>`;
+ $("#modal").innerHTML=`<div class="modal" role="dialog" aria-label="خريطة الأسئلة"><div class="card"><h2>خريطة الأسئلة</h2><p class="mut">🟦 تمت الإجابة · ⬛ لم تتم · 🟡 للمراجعة</p><h3>اختيار من متعدد (1–35)</h3>${grid("mcq")}<h3>مقالي (36–50)</h3>${grid("essay")}<button class="btn block" id="cl">إغلاق</button></div></div>`;
+ $("#modal").querySelectorAll(".dot").forEach(b=>b.onclick=()=>{S.cur=+b.dataset.i;render()});$("#cl").onclick=closeMap}
+function ask(msg,yes,onYes){$("#modal").innerHTML=`<div class="modal" role="alertdialog"><div class="card center" style="margin-top:20vh"><p style="margin-bottom:14px">${msg}</p><button class="btn pri" id="y">${yes}</button> <button class="btn" id="n">رجوع</button></div></div>`;$("#y").onclick=()=>{closeMap();onYes()};$("#n").onclick=closeMap}
+function askSubmit(){const left=Q.length-count();ask(`${left?`لديك <b>${left}</b> سؤال بدون إجابة.<br>`:""}بعد التسليم لا يمكن تعديل الإجابات. هل تريد التسليم؟`,"نعم، سلّم",()=>{S.date=new Date().toLocaleString("en-GB");go("submit")})}
+
+/* ---------- WhatsApp ---------- */
+function answersText(full){const m=[],e=[];Q.forEach((q,i)=>{if(q.type==="mcq")m.push(`${i+1}-${S.ans[i]===undefined?"—":L[S.ans[i]]}`);else e.push(`Q${i+1}) ${(S.ans[i]||"").trim()||"—"}`)});
+ const mc=Q.reduce((s,q,i)=>s+(q.type==="mcq"?score(i):0),0);
+ return`امتحان البكالوريا (الوحدتان 3 و4)\nالطالب/ة: ${S.name.trim()}\nالتاريخ: ${S.date}\nتمت الإجابة: ${count()}/${Q.length}\nدرجة الاختيار من متعدد: ${mc}/${MCQT}\n\nMCQ:\n${m.join(" | ")}`+(full?`\n\nالمقالي:\n${e.join("\n\n")}`:"")}
+function waInfo(){const full=answersText(true),enc=encodeURIComponent(full);
+ if(enc.length<=6000)return{long:false,full,url:`https://wa.me/${WA}?text=${enc}`};
+ return{long:true,full,url:`https://wa.me/${WA}?text=${encodeURIComponent(answersText(false)+"\n\n(إجابات المقالي طويلة: سألصقها أو أرفق ملف PDF)")}`}}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
+function submit(){const w=waInfo();
+ app.innerHTML=`<div class="wrap"><section class="card center">${logo}<h1 class="grad">تم تسليم الامتحان 🎉</h1><p>${esc(S.name)} — أجبت ${count()} من ${Q.length}</p>
+ <p class="mut" style="margin-top:12px">الخطوة 1: اضغط الزر ثم اضغط «إرسال» داخل واتساب إلى <bdi dir="ltr">${PHONE}</bdi></p>
+ ${w.long?`<div class="box bad">إجاباتك المقالية طويلة على رابط واتساب. اضغط «نسخ كل الإجابات» والصقها في نفس المحادثة بعد فتحها.</div>`:""}
+ <a class="btn wa block" id="wa" target="_blank" rel="noopener" href="${w.url}">📲 إرسال الإجابات على واتساب</a>
+ <button class="btn block" id="cp">📋 نسخ كل الإجابات</button><p class="mut" id="msg"></p>
+ <p class="mut" style="margin-top:8px">الخطوة 2: بعد الإرسال اعرض التصحيح</p>
+ <button class="btn pri block" id="res" ${S.sent?"":"disabled"}>عرض التصحيح والنتيجة ←</button></section>${sign()}</div>`;
+ const unlock=()=>{S.sent=true;save();$("#res").disabled=false};
+ $("#wa").addEventListener("click",()=>{if(w.long)copy(w.full);unlock()});
+ $("#cp").onclick=async()=>{const ok=await copy(w.full);$("#msg").textContent=ok?"✓ تم النسخ — الصقها في محادثة واتساب":"تعذر النسخ تلقائيًا"};
+ $("#res").onclick=()=>go("results")}
+
+function results(){const a=analysis();
+ app.innerHTML=`<div class="wrap"><section class="card center"><h1 class="grad">نتيجة ${esc(S.name)}</h1><div class="ring" style="--p:${a.pct}"><div><b id="pct">${a.pct}%</b><span id="got" dir="ltr">${a.got} / ${TOTAL}</span></div></div><h3>${a.level}</h3>
+ <p class="mut">اختيار من متعدد: ${a.mcq}/${MCQT} · مقالي (تقديري): ${a.es}/${ET}</p>
+ <button class="btn pri block" id="pdf">⬇️ تنزيل تقرير PDF</button><p class="mut" id="pmsg"></p></section>
+ <section class="card"><h2>تحليل المستوى حسب الدرس</h2>${Object.keys(LESSONS).map(k=>{const b=a.by[k],p=Math.round(b.got/b.max*100);return`<div class="lrow"><div class="h"><span><bdi>${k}</bdi> ${LESSONS[k].ar}</span><b>${b.got}/${b.max} (${p}%)</b></div><div class="bar"><i style="width:${p}%"></i></div></div>`}).join("")}</section>
+ <section class="card"><h2>ركّز على هذا لضمان الدرجة النهائية 🎯</h2><ul class="rules">${a.advice.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>
+ <div class="box bad" style="margin-bottom:16px">تصحيح المقالي آلي استرشادي يعتمد على الكلمات المفتاحية، وقد يخطئ. قارن إجابتك بالنموذجية وعدّل علامة كل نقطة، والدرجة النهائية لمعلمتك. الإجابات النموذجية مبنية على الكتاب المدرسي، وليست نموذج تصحيح رسمي من الوزارة.</div>
+ ${Q.map((q,i)=>`<article class="card" id="r${i}"><div class="tags"><span class="tag">سؤال ${i+1}</span><span class="tag">درس <bdi>${q.lesson}</bdi></span><span class="tag" id="s${i}">${score(i)} / ${q.max}</span><span class="tag">${q.src}</span></div><p class="qtext en">${esc(q.text)}</p>
+ ${q.type==="mcq"?`<div class="box en ${S.ans[i]===q.ans?"model":"bad"}">Your answer: ${S.ans[i]===undefined?"— (not answered)":L[S.ans[i]]+") "+esc(q.opts[S.ans[i]])} ${S.ans[i]===q.ans?"✓":"✗"}</div><div class="box model en">Model answer: ${L[q.ans]}) ${esc(q.opts[q.ans])}\n💡 ${esc(q.why)}</div>`
+ :`<div class="box me en">${esc((S.ans[i]||"").trim()||"— (not answered)")}</div><div class="box model"><b>الإجابة النموذجية (علّم على ما ذكرته في إجابتك)</b>${q.points.map((p,j)=>`<label class="pt"><input type="checkbox" data-i="${i}" data-j="${j}" ${checks(i)[j]?"checked":""}><span>${esc(p.t)}</span></label>`).join("")}</div>`}
+ ${sign()}</article>`).join("")}
+ <button class="btn block" id="again">↻ محاولة جديدة (مسح الإجابات)</button></div>`;
+ app.querySelectorAll(".pt input").forEach(c=>c.onchange=()=>{const{i,j}=c.dataset;(S.over[i]=S.over[i]||{})[j]=c.checked;const y=scrollY;render();scrollTo(0,y)});
+ $("#pdf").onclick=async()=>{const b=$("#pdf"),m=$("#pmsg");b.disabled=true;m.textContent="جاري تجهيز الملف...";
+  try{await new Promise(r=>setTimeout(r,50));const blob=await makePDF();const name="Exam-Report.pdf",url=URL.createObjectURL(blob);
+   m.innerHTML=`✓ الملف جاهز · <a style="color:var(--sky)" href="${url}" download="${name}">اضغط هنا إن لم يبدأ التنزيل</a>`;
+   const link=document.createElement("a");link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();
+   const f=new File([blob],name,{type:"application/pdf"});
+   if(navigator.canShare&&navigator.canShare({files:[f]})){const s=document.createElement("button");s.className="btn wa block";s.textContent="📤 مشاركة ملف PDF (واتساب)";s.onclick=()=>navigator.share({files:[f]}).catch(()=>{});m.appendChild(s)}
+  }catch(e){m.textContent="تعذر إنشاء الملف: "+e.message}b.disabled=false};
+ $("#again").onclick=()=>ask("سيتم مسح كل الإجابات والنتيجة. نزّل ملف PDF أولًا إن أردت الاحتفاظ به.","امسح وابدأ",()=>{const n=S.name;S=fresh();S.name=n;render()})}
+
+/* ---------- PDF: pages drawn like the app screens, no external libraries ---------- */
+async function makePDF(){
+ if(document.fonts&&document.fonts.ready)await document.fonts.ready;
+ const W=1240,H=1754,M=60,CW=W-2*M,pages=[];let c,x,y;
+ const font=(s,b)=>`${b?"700 ":""}${s}px "Cairo","Segoe UI",Tahoma,Arial,sans-serif`;
+ const rr=(X,Y,w,h,r,fill,stroke)=>{x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath();if(fill){x.fillStyle=fill;x.fill()}if(stroke){x.strokeStyle=stroke;x.lineWidth=2;x.stroke()}};
+ const txt=(s,X,Y,{size=24,bold=false,color="#eef4ff",align="left",rtl=false}={})=>{x.font=font(size,bold);x.fillStyle=color;x.direction=rtl?"rtl":"ltr";x.textAlign=align;x.textBaseline="top";x.fillText(s,X,Y)};
+ function wrap(s,w,size,bold){x.font=font(size,bold);const out=[];String(s).split("\n").forEach(par=>{let line="";par.split(/\s+/).forEach(word=>{const t=line?line+" "+word:word;if(x.measureText(t).width<=w){line=t;return}if(line)out.push(line);line=word;while(x.measureText(line).width>w){let n=line.length-1;while(n>1&&x.measureText(line.slice(0,n)).width>w)n--;out.push(line.slice(0,n));line=line.slice(n)}});out.push(line)});return out}
+ function flush(){if(c){pages.push(c.toDataURL("image/jpeg",.8));c.width=c.height=0}}
+ function newPage(){flush();c=document.createElement("canvas");c.width=W;c.height=H;x=c.getContext("2d");
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,"#071330");g.addColorStop(1,"#040a1d");x.fillStyle=g;x.fillRect(0,0,W,H);
+  rr(M,28,CW,70,18,"#0e2a66","#2f7bff");txt(TEACHER,M+24,48,{size:28,bold:true});txt("امتحان البكالوريا — الوحدتان 3 و4",W-M-24,46,{size:26,color:"#8fd0ff",align:"right",rtl:true});
+  txt(`${TITLE_AR} — ${PHONE}`,W/2,H-55,{size:20,color:"#a9bbe0",align:"center",rtl:true});y=122}
+ // one card = list of blocks; split across pages when long
+ function card(blocks){const rows=[];blocks.forEach(b=>{const rtl=!!b.rtl,size=b.size||24;wrap(b.t,CW-90,size,b.bold).forEach((line,k)=>rows.push({line,rtl,size,bold:b.bold,color:b.color,bg:b.bg,h:size*1.6,gap:k?0:(b.gap??12)}))});
+  let k=0;while(k<rows.length){let h=36,n=k;const room=H-80-y;while(n<rows.length&&h+rows[n].h+rows[n].gap<=room){h+=rows[n].h+rows[n].gap;n++}
+   const whole=rows.slice(k).reduce((s,r)=>s+r.h+r.gap,36);
+   if(n===k||(n<rows.length&&whole<=H-210)){newPage();continue}
+   rr(M,y,CW,h,22,"#0e2150","#244181");let yy=y+16;
+   for(;k<n;k++){const r=rows[k];yy+=r.gap;if(r.bg){x.fillStyle=r.bg;x.fillRect(M+22,yy-(r.gap?4:0),CW-44,r.h+(r.gap?4:0))}
+    txt(r.line,r.rtl?W-M-40:M+40,yy+4,{size:r.size,bold:r.bold,color:r.color,align:r.rtl?"right":"left",rtl:r.rtl});yy+=r.h}
+   y+=h+20;if(k<rows.length)newPage()}}
+ const a=analysis(),ar=(t,o={})=>Object.assign({t,rtl:true},o);
+ newPage();
+ card([ar("تقرير مستوى الطالب",{size:40,bold:true,color:"#8fd0ff"}),ar(`الاسم: ${S.name.trim()}`,{size:28,bold:true}),ar(`تاريخ التسليم: ${S.date}`),ar(`النتيجة: ${a.got} من ${TOTAL} (${a.pct}%)`,{size:34,bold:true,color:"#ffd166"}),ar(a.level,{size:28}),ar(`اختيار من متعدد: ${a.mcq}/${MCQT} — مقالي (تقديري): ${a.es}/${ET}`)]);
+ card([ar("المستوى حسب الدرس",{size:30,bold:true,color:"#8fd0ff"}),...Object.keys(LESSONS).map(k=>{const b=a.by[k],p=Math.round(b.got/b.max*100);return ar(`درس ${k} — ${LESSONS[k].ar}: ${b.got}/${b.max} (${p}%)`,{color:p>=85?"#35d49a":p>=60?"#ffd166":"#ff7b8a"})})]);
+ card([ar("ركّز على هذا لضمان الدرجة النهائية",{size:30,bold:true,color:"#8fd0ff"}),...a.advice.map(t=>ar("• "+t)),ar("تصحيح المقالي استرشادي، والدرجة النهائية للمعلمة. الإجابات النموذجية مبنية على الكتاب المدرسي.",{size:20,color:"#a9bbe0"})]);
+ newPage();
+ Q.forEach((q,i)=>{const b=[ar(`سؤال ${i+1} — ${q.type==="mcq"?"اختيار من متعدد":"مقالي"} — درس ${q.lesson} — الدرجة ${score(i)} من ${q.max} — ${q.src}`,{size:21,color:"#8fd0ff"}),{t:q.text,bold:true,size:27}];
+  if(q.type==="mcq"){const ok=S.ans[i]===q.ans;q.opts.forEach((o,j)=>b.push({t:`${L[j]}) ${o}${j===q.ans?"   ✓":""}`,gap:6,bg:j===q.ans?"#0f4a39":j===S.ans[i]?"#5a1d32":null}));
+   b.push({t:`Your answer: ${S.ans[i]===undefined?"not answered":L[S.ans[i]]} ${ok?"✓":"✗"}`,color:ok?"#35d49a":"#ff7b8a",bold:true});b.push({t:`Model answer: ${L[q.ans]}) ${q.opts[q.ans]} — ${q.why}`,color:"#9ff0cd",bg:"#0b3a2e"})}
+  else{const ch=checks(i);b.push(ar("إجابة الطالب:",{bold:true}));b.push({t:(S.ans[i]||"").trim()||"— (not answered)",gap:4,bg:"#08173a"});b.push(ar("الإجابة النموذجية (✓ ذكرتها — ✗ ناقصة):",{bold:true,color:"#35d49a"}));q.points.forEach((p,j)=>b.push({t:`${ch[j]?"✓":"✗"} ${p.t}`,gap:5,color:ch[j]?"#9ff0cd":"#ffb3bd"}))}
+  b.push(ar(`${TEACHER} ✍ — ${PHONE}`,{size:19,color:"#6fc3ff",gap:14}));card(b)});
+ flush();
+ // assemble PDF
+ const parts=[],off=[];let len=0;const put=d=>{const u=typeof d==="string"?new TextEncoder().encode(d):d;parts.push(u);len+=u.length};
+ const obj=(n,body,stream)=>{off[n]=len;put(`${n} 0 obj\n${body}\n`);if(stream){put("stream\n");put(stream);put("\nendstream\n")}put("endobj\n")};
+ put("%PDF-1.4\n");obj(1,"<< /Type /Catalog /Pages 2 0 R >>");
+ obj(2,`<< /Type /Pages /Count ${pages.length} /Kids [${pages.map((_,i)=>`${3+i*3} 0 R`).join(" ")}] >>`);
+ pages.forEach((d,i)=>{const n=3+i*3,bin=atob(d.split(",")[1]),u=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)u[j]=bin.charCodeAt(j);
+  obj(n,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /I ${n+1} 0 R >> >> /Contents ${n+2} 0 R >>`);
+  obj(n+1,`<< /Type /XObject /Subtype /Image /Width ${W} /Height ${H} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${u.length} >>`,u);
+  const s="q 595 0 0 842 0 0 cm /I Do Q";obj(n+2,`<< /Length ${s.length} >>`,s)});
+ const N=3+pages.length*3,xr=len;put(`xref\n0 ${N}\n0000000000 65535 f \n`);for(let n=1;n<N;n++)put(String(off[n]).padStart(10,"0")+" 00000 n \n");
+ put(`trailer\n<< /Size ${N} /Root 1 0 R >>\nstartxref\n${xr}\n%%EOF`);
+ return new Blob(parts,{type:"application/pdf"})}
+render();
+</script>
+</body>
+</html>
